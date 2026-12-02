@@ -40,6 +40,7 @@ export const teamConfig: TeamConfig = {
     { login: "ayoub-el-kajji-v", displayName: "Ayoub El Kajji" },
     { login: "GeraldineFromVates", displayName: "Géraldine" },
     { login: "MelissaFrncJrg", displayName: "Mélissa Franca" },
+    { login: "mikitakavaliouvates", displayName: "Mikita Kavaliou" },
   ],
 };
 
